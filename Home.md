@@ -1,31 +1,31 @@
-Ripasso per l'interrogazione di informatica
+# Ripasso per l'interrogazione di informatica
 
 ***
 
-DEFINIZIONE||
+DEFINIZIONE||  
 Sono delle collezioni di dati logicamente correlati, organizzati e strutturati. Sono gestiti nelle memorie di massa e utilizzando appositi software 
 (indicati col termine DBMS) possono essere gestiti
 
 ***
 
-EFFICIENZA||
+EFFICIENZA||  
 In un DB l'efficienza sarebbe la velocità di elaborazione con la quale si trova un'informazione, specialmente quando si applicano criteri di ricerca.
 
 ***
 
-SICUREZZA||
+SICUREZZA||  
 	- Sicurezza: impedire che il DB venga danneggiato volontariamente (attacco hacker/fisico) o involontariamente (ops ci sono caduto sopra)
 	- Integrità: garantire che le operazioni effettuate (da utenti autorizzati) non provochino una perdita di consistenza di quest'ultimi
 	- Consistenza: garantire che i dati immessi siano significativie utilizzabili nelle applicazioni dell'azienda
 
 ***
 
-NOTA BENE||
+NOTA BENE||  
 I DBMS consentono all'utente di allontanarsi dall'hardware e di avvicinarsi al software, cosicchè il software non debba concentrarsi sul lato hardware.
 
 ***
 
-DBMS||
+DBMS||  
 Il DBMS gestisce gli archivi di dati e dev'essere in grado di:
 1) creare nuovi DataBase attraverso il linguaggio DDL (Data Definition Language). Esso inoltre gestisce le tabelle (inserimento, variazione e cancellazione) e le 
    autoriazzazioni agli accessi ai permessi (come "solo lettura" ed "inserimento di dati")
@@ -35,7 +35,7 @@ Il DBMS gestisce gli archivi di dati e dev'essere in grado di:
 
 ***
 
-METADATI||
+METADATI||  
 Tutti i dati che descrivono uno o più dati (contenuti nel dizionario/catalogo dei dati)
 Essi sono memorizzati direttamente nel DB, fornendo dunque indipendenza logica dei programmi dai dati
 Grazie ad essi il DBMS è in grado di realizzare controlli garantendo l'integrità dei dati, autorizzare gli utenti in base alle regole per l'accesso ai dati e controlli della
@@ -43,14 +43,14 @@ consistenza
 
 ***
 
-DIFFERENZA TRA "DIPENDENZA DAI DATI" E "INDIPENDENZA DALLA STRUTTURA LOGICA DEI DATI"||
+DIFFERENZA TRA "DIPENDENZA DAI DATI" E "INDIPENDENZA DALLA STRUTTURA LOGICA DEI DATI"||  
 La "DIPENDENZA DAI DATI" è "file based" (che presenta la difficoltà nel modificare gli archivi del sistema perchè bisognerebbe aggiornare i programmi che li utilizzano)
 mentre la "INDIPENDENZA DALLA STRUTTURA LOGICA DEI DATI" è basata su database (che presenta "flessibilità" nel modificare la struttura dei dati con poche modifiche ai 
 programmi che ne fanno utilizzo). Un altro aspetto di efficienza nell'organizzazione degli archivi con i DB è la possibilità di utilizzare linguaggi specifici
 
 ***
 
-I 3 LIVELLI DI ASTRAZIONE||
+I 3 LIVELLI DI ASTRAZIONE||  
 Sono impostazioni concettuali e sono:
 	1. Livello Esterno: la visione del DB che importa di più all'utente
 	2. Livello Logico: la visione del DB dal punto di vista logico e descrive entità, attributi, associazioni e vincoli
@@ -59,16 +59,16 @@ Sono impostazioni concettuali e sono:
 
 ***
 
-REPORT||
+REPORT||  
 La presentazione dei dati in un formato comodo per una categoria di utenti.
 
 ***
 
-SQL||
+SQL||  
 è un linguaggio non procedurale per un DB relazionale che serve ad interrogare e persino a definire e manipolare i dati utilizzando un "linguaggio dichiarativo" ovvero
 "CREATE TABLE nomeTabella" invece di "begin  file nomeTabella;  string Buffer, ecc..."
 
-DATABASE ADMINISTRATOR//PROGRAMMATORI//UTENTI FINALI||
+DATABASE ADMINISTRATOR//PROGRAMMATORI//UTENTI FINALI||  
 Il DBA ovvero l'amministratore (dunque gestore) del DB ha i sqguenti compiti:
 	1) Implementazione del modello logico del DB su hard disk
 	2) Gestione dei dati
@@ -86,7 +86,7 @@ Gli utenti finali più esperti che intendono accedere al DB utilizzano un lingua
 
 ***
 
-TRANSAZIONE//
+TRANSAZIONE||  
 Una transazione è l'insieme di operazioni di interrogazione o modifica del DB eseguite all'unisono come un'unica operazione
 Per evitare anomalie durante una transazione si fa uso dei "lock" dove ogni transazione invia unarichiesta di lock al controllore (non del pullman ma quello della 
 concorrenza) prima di accedere ai dati.
@@ -100,7 +100,7 @@ dovesse scadere questo tempo predefinito.
 
 ***
 
-ACID(non di stomaco)//
+ACID(non di stomaco)||  
 Atomicità: la transazione è un'entità indivisbile
 Consistenza: la transazione non deve violare i vincoli di integrità 
 Isolazione: gli effetti di una transazione dev'essere indipendente da quelle di tutte le altre
