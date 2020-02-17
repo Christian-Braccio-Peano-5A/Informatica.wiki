@@ -51,11 +51,10 @@ programmi che ne fanno utilizzo). Un altro aspetto di efficienza nell'organizzaz
 ***
 
 ## I 3 LIVELLI DI ASTRAZIONE||  
-Sono impostazioni concettuali e sono:
-	1. Livello Esterno: la visione del DB che importa di più all'utente
-	2. Livello Logico: la visione del DB dal punto di vista logico e descrive entità, attributi, associazioni e vincoli
-	3. Livello Interno: rappresenta fisicamente il DB nel computer fornendo le info sulla realizzazione del livello logico. Si interfaccia con il sistema operativo per la
-			    collocazione dei dati sui dischi
+Sono impostazioni concettuali e sono:  
+	1. Livello Esterno: la visione del DB che importa di più all'utente  
+	2. Livello Logico: la visione del DB dal punto di vista logico e descrive entità, attributi, associazioni e vincoli  
+	3. Livello Interno: rappresenta fisicamente il DB nel computer fornendo le info sulla realizzazione del livello  logico. Si interfaccia con il sistema operativo per la collocazione dei dati sui dischi  
 
 ***
 
@@ -70,17 +69,17 @@ La presentazione dei dati in un formato comodo per una categoria di utenti.
 
 ## DATABASE ADMINISTRATOR//PROGRAMMATORI//UTENTI FINALI||  
 Il DBA ovvero l'amministratore (dunque gestore) del DB ha i seguenti compiti:
-	1) Implementazione del modello logico del DB su hard disk
-	2) Gestione dei dati
-	3) Autorizzazione degli accessi
-	4) Definizione di viste (per accessi parziali di utenti al DB)
-	5) Controllo dei programmi che richiedono l'uso del DB
-	6) Manutenzione periodica del DB (efficienza e ottimizzazione risorse)
-	7) Controllo sugli interventi di recupero di dati
-	8) Controllo dello spazio disponibile residuo su memoria di massa
-Il DBA si fa aiutare da DBMS e sistemisti, analisti, programmatori ecc..
+	1) Implementazione del modello logico del DB su hard disk  
+	2) Gestione dei dati  
+	3) Autorizzazione degli accessi  
+	4) Definizione di viste (per accessi parziali di utenti al DB)  
+	5) Controllo dei programmi che richiedono l'uso del DB  
+	6) Manutenzione periodica del DB (efficienza e ottimizzazione risorse)  
+	7) Controllo sugli interventi di recupero di dati  
+	8) Controllo dello spazio disponibile residuo su memoria di massa  
+Il DBA si fa aiutare da DBMS e sistemisti, analisti, programmatori ecc..  
 
-I programmatori che vogliono utilizzare i dati presenti nel DB per le loro applicazioni utilizzano un linguaggio DML
+I programmatori che vogliono utilizzare i dati presenti nel DB per le loro applicazioni utilizzano un linguaggio DML  
 
 Gli utenti finali più esperti che intendono accedere al DB utilizzano un linguaggio QL mentre quelli meno esperti si fanno aiutare da programmi con interfacce grafiche
 
