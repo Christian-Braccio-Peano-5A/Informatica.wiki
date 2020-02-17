@@ -68,7 +68,7 @@ La presentazione dei dati in un formato comodo per una categoria di utenti.
 "CREATE TABLE nomeTabella" invece di "begin  file nomeTabella;  string Buffer, ecc..."
 
 ## DATABASE ADMINISTRATOR//PROGRAMMATORI//UTENTI FINALI||  
-Il DBA ovvero l'amministratore (dunque gestore) del DB ha i seguenti compiti:
+Il DBA ovvero l'amministratore (dunque gestore) del DB ha i seguenti compiti:  
 	1) Implementazione del modello logico del DB su hard disk  
 	2) Gestione dei dati  
 	3) Autorizzazione degli accessi  
